@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recurring</title>
+
+<style>
+body {
+    margin: 0;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.phone {
+    width: 360px;
+    height: 700px;
+    background: white;
+    border: 3px solid black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    position: relative;
+}
+
+.header .center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.login {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.search {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.panel {
+    width: 90%;
+    height: 85%;
+    margin: 0 auto;
+    background: #7fa0d8;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    font-size: 16px;
+}
+
+.calendar-container {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.cell {
+    height: 25px;
+    border: 1px solid black;
+}
+
+.fill {
+    background: black;
+}
+
+.nav {
+    display: flex;
+    border-top: 2px solid black;
+}
+
+.nav button {
+    flex: 1;
+    border: 2px solid black;
+    background: white;
+    padding: 10px 0;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="header">
+        <div class="login" onclick="location.href='login.html'">👤</div>
+
+        <div class="center">ClearSpend</div>
+
+        <div class="search" onclick="alert('Under Development')">🔍</div>
+    </div>
+
+    <div class="panel">
+
+        <div class="content">
+
+            <strong>March</strong>
+
+            <div class="calendar-container">
+                <div class="calendar">
+
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell fill"></div>
+                    <div class="cell"></div>
+
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell fill"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell fill"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell"></div>
+                    <div class="cell fill"></div>
+
+                </div>
+            </div>
+
+            <div>■ = Recurring Charge Date</div>
+
+            <div><strong>Next charge:</strong> Netflix Mar 6th</div>
+
+            <div>
+                <strong>Monthly Total:</strong> $118.97<br>
+                <strong>Average Weekly:</strong> $29.74<br>
+                <strong>Highest Charge:</strong> Phone $65.00
+            </div>
+
+            <div>
+                <strong>This Month:</strong><br>
+                Netflix $14.99........Mar 6th<br>
+                Spotify $9.99........Mar 10th<br>
+                Phone $65.00........Mar 19th<br>
+                Planet Fitness $29.99........Mar 28th
+            </div>
+
+            <div>You have 4 recurring charges this month</div>
+
+        </div>
+
+        <div class="nav">
+            <button onclick="location.href='index.html'">🏠</button>
+            <button onclick="location.href='recurring.html'">↻</button>
+            <button onclick="location.href='budget.html'">$</button>
+            <button onclick="location.href='transactions.html'">💼</button>
+            <button onclick="location.href='monthlysummary.html'">M</button>
+            <button onclick="location.href='weeklysummary.html'">W</button>
+            <button onclick="location.href='alerts.html'">!</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

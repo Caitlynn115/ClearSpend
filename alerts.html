@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alerts</title>
+
+<style>
+body {
+    margin: 0;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.phone {
+    width: 360px;
+    height: 700px;
+    background: white;
+    border: 3px solid black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    position: relative;
+}
+
+.header .center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.login {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.search {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.panel {
+    width: 90%;
+    height: 85%;
+    margin: 0 auto;
+    background: #7fa0d8;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 15px;
+    font-size: 16px;
+}
+
+.alert-title {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.switch-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.switch {
+    position: relative;
+    width: 50px;
+    height: 25px;
+    background: black;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.knob {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    top: 2.5px;
+    left: 25px;
+    transition: left 0.3s;
+}
+
+.switch.off {
+    background: #ccc;
+}
+
+.switch.off .knob {
+    left: 5px;
+}
+
+.nav {
+    display: flex;
+    border-top: 2px solid black;
+}
+
+.nav button {
+    flex: 1;
+    border: 2px solid black;
+    background: white;
+    padding: 10px 0;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="header">
+        <div class="login" onclick="location.href='login.html'">👤</div>
+
+        <div class="center">ClearSpend</div>
+
+        <div class="search" onclick="alert('Under Development')">🔍</div>
+    </div>
+
+    <div class="panel">
+
+        <div class="content">
+
+            <div class="alert-title">Toggle Alerts</div>
+
+            <div class="card">
+                <strong>Due Soon:</strong><br><br>
+                Spotify<br>
+                - $9.99<br>
+                March 10th
+            </div>
+
+            <div class="card switch-container">
+                <div><strong>Alerts</strong></div>
+                <div class="switch" id="alertSwitch" onclick="toggleSwitch()">
+                    <div class="knob"></div>
+                </div>
+            </div>
+
+            <div>
+                You will be notified before charges are processed.
+            </div>
+
+        </div>
+
+        <div class="nav">
+            <button onclick="location.href='index.html'">🏠</button>
+            <button onclick="location.href='recurring.html'">↻</button>
+            <button onclick="location.href='budget.html'">$</button>
+            <button onclick="location.href='transactions.html'">💼</button>
+            <button onclick="location.href='monthlysummary.html'">M</button>
+            <button onclick="location.href='weeklysummary.html'">W</button>
+            <button onclick="location.href='alerts.html'">!</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+let isOn = true;
+
+function toggleSwitch() {
+    const sw = document.getElementById("alertSwitch");
+
+    isOn = !isOn;
+
+    if (isOn) {
+        sw.classList.remove("off");
+        alert("Alerts turned ON");
+    } else {
+        sw.classList.add("off");
+        alert("Alerts turned OFF");
+    }
+}
+</script>
+
+</body>
+</html>

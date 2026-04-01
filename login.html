@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClearSpend Login</title>
+
+<style>
+body {
+    margin: 0;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.phone {
+    width: 360px;
+    height: 700px;
+    background: white;
+    border: 3px solid black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    padding: 15px;
+    font-weight: bold;
+}
+
+.panel {
+    width: 90%;
+    height: 85%;
+    background: #7fa0d8;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.title {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #d3dbea;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #2b4fa3;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    display: none;
+    text-align: center;
+}
+
+.signup {
+    font-size: 14px;
+}
+
+.signup a {
+    color: orange;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="header">ClearSpend</div>
+
+    <div class="panel">
+        <div class="inner">
+
+            <div class="title">Login Now</div>
+
+            <input id="username" type="text" placeholder="Email or Username">
+            <input id="password" type="password" placeholder="Password">
+
+            <div id="error" class="error">Please enter both a Username and a Password</div>
+
+            <button onclick="login()">LOGIN</button>
+
+            <div class="signup">
+                Not a member? <a href="signup.html">Sign up now</a>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value.trim();
+    const pass = document.getElementById("password").value.trim();
+    const error = document.getElementById("error");
+
+    if (user === "" || pass === "") {
+        error.style.display = "block";
+    } else {
+        error.style.display = "none";
+        window.location.href = "index.html"; 
+    }
+}
+</script>
+
+</body>
+</html>

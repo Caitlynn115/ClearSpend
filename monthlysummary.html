@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monthly Summary</title>
+
+<style>
+body {
+    margin: 0;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.phone {
+    width: 360px;
+    height: 700px;
+    background: white;
+    border: 3px solid black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    position: relative;
+}
+
+.header .center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.login {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.search {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.panel {
+    width: 90%;
+    height: 85%;
+    margin: 0 auto;
+    background: #7fa0d8;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; 
+    padding: 15px;
+    font-size: 16px;
+}
+
+.divider {
+    height: 2px;
+    background: black;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.bar-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bar {
+    flex: 1;
+    height: 20px;
+    border: 2px solid black;
+    background: white;
+}
+
+.fill {
+    height: 100%;
+    background: black;
+}
+
+.nav {
+    display: flex;
+    border-top: 2px solid black;
+}
+
+.nav button {
+    flex: 1;
+    border: 2px solid black;
+    background: white;
+    padding: 10px 0;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="header">
+        <div class="login" onclick="location.href='login.html'">👤</div>
+
+        <div class="center">ClearSpend</div>
+
+        <div class="search" onclick="alert('Under Development')">🔍</div>
+    </div>
+
+    <div class="panel">
+
+        <div class="content">
+
+            <div>
+                <strong>Monthly Summary</strong><br>
+                Total spent: $2,000<br>
+                Percentage of Budget: 40%
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="category">
+                <strong>Food</strong>
+                <div class="bar-container">
+                    <div class="bar">
+                        <div class="fill" style="width:30%"></div>
+                    </div>
+                    <div>30%</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <strong>Bills</strong>
+                <div class="bar-container">
+                    <div class="bar">
+                        <div class="fill" style="width:45%"></div>
+                    </div>
+                    <div>45%</div>
+                </div>
+            </div>
+
+            <div class="category">
+                <strong>Misc</strong>
+                <div class="bar-container">
+                    <div class="bar">
+                        <div class="fill" style="width:25%"></div>
+                    </div>
+                    <div>25%</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="nav">
+            <button onclick="location.href='index.html'">🏠</button>
+            <button onclick="location.href='recurring.html'">↻</button>
+            <button onclick="location.href='budget.html'">$</button>
+            <button onclick="location.href='transactions.html'">💼</button>
+            <button onclick="location.href='monthlysummary.html'">M</button>
+            <button onclick="location.href='weeklysummary.html'">W</button>
+            <button onclick="location.href='alerts.html'">!</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

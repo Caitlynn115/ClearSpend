@@ -1,0 +1,182 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set Goal</title>
+
+<style>
+body {
+    margin: 0;
+    background: #dcdcdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.phone {
+    width: 360px;
+    height: 700px;
+    background: white;
+    border: 3px solid black;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    position: relative;
+}
+
+.header .center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.login {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.search {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.panel {
+    width: 90%;
+    height: 85%;
+    margin: 0 auto;
+    background: #7fa0d8;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+.goal-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 35px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background: white;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 100%;
+    height: 94%;
+    background: black;
+}
+
+.big-text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.small-text {
+    font-size: 14px;
+}
+
+.add-btn {
+    padding: 10px 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background: white;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    border-top: 2px solid black;
+}
+
+.nav button {
+    flex: 1;
+    border: 2px solid black;
+    background: white;
+    padding: 10px 0;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="header">
+        <div class="login" onclick="location.href='login.html'">👤</div>
+
+        <div class="center">ClearSpend</div>
+
+        <div class="search" onclick="alert('Under Development')">🔍</div>
+    </div>
+
+    <div class="panel">
+
+        <div class="content">
+
+            <div class="goal-title">Savings Goal: $4,000</div>
+
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+
+            <div class="big-text">$3,760 saved</div>
+            <div class="small-text">$240 remaining</div>
+
+            <div class="big-text">You have achieved 94% of your goal</div>
+            <div class="small-text">You're almost there!</div>
+
+            <button class="add-btn" onclick="alert('Under Development')">
+                Add Money to Goal
+            </button>
+
+            <div class="small-text">Last added: $85 March 2nd</div>
+            <div class="small-text">Estimated Completion: April </div>
+
+        </div>
+
+        <div class="nav">
+            <button onclick="location.href='index.html'">🏠</button>
+            <button onclick="location.href='recurring.html'">↻</button>
+            <button onclick="location.href='budget.html'">$</button>
+            <button onclick="location.href='transactions.html'">💼</button>
+            <button onclick="location.href='monthlysummary.html'">M</button>
+            <button onclick="location.href='weeklysummary.html'">W</button>
+            <button onclick="location.href='alerts.html'">!</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
